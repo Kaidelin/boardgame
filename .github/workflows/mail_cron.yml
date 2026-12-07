@@ -1,10 +1,6 @@
 name: Send Daily Boardgame Reminder
 
 on:
-  schedule:
-    - cron: '27 19 * * *'
-    - cron: '43 19 * * *'
-    - cron: '57 19 * * *'
   workflow_dispatch:
 
 jobs:
